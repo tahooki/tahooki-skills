@@ -1,0 +1,4 @@
+interface:
+  display_name: "Photorealistic Cinematic CGI"
+  short_description: "C++ 또는 Rust와 GPU로 실사급 3D 영상을 제작하고 화질과 움직임을 검수합니다"
+  default_prompt: "$photorealistic-cinematic-cgi 스위스의 봄 기차 여행을 실제 카메라로 촬영한 듯한 4K 24fps 영상으로 만들어 줘."
